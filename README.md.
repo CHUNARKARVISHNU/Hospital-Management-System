@@ -1,0 +1,47 @@
+
+# Hospital Management System
+
+A complete backend application developed using
+Java and Spring Boot REST API.
+
+## Technologies Used
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Maven
+- REST API
+- Swagger
+- Postman
+
+## Main Modules
+1. Patient Management
+2. Doctor Management
+3. Appointment Management
+
+## Features
+- Register patients
+- Manage doctors
+- Book appointments
+- View records
+- Update records
+- Delete records
+- Database relationships
+- Input validation
+- Global exception handling
+- Swagger API documentation
+
+## Architecture
+Controller -> Service -> Repository -> Database
+
+## Database
+MySQL: hospitaldb
+
+## API Documentation
+/swagger-ui/index.html
+
+## Project Learning Outcomes
+Learned how to build a multi-tier Java backend,
+design database relationships, implement REST APIs,
+integrate MySQL using Hibernate and document APIs.
