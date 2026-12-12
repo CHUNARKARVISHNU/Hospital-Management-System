@@ -1,0 +1,62 @@
+
+# Hospital Management REST API Documentation
+
+Base URL:
+http://localhost:8080
+
+## Patient APIs
+
+POST /api/patients
+Create a patient.
+
+GET /api/patients
+Get all patients.
+
+GET /api/patients/{id}
+Get patient by ID.
+
+PUT /api/patients/{id}
+Update patient.
+
+DELETE /api/patients/{id}
+Delete patient.
+
+## Doctor APIs
+
+POST /api/doctors
+Create a doctor.
+
+GET /api/doctors
+Get all doctors.
+
+GET /api/doctors/{id}
+Get doctor by ID.
+
+PUT /api/doctors/{id}
+Update doctor.
+
+DELETE /api/doctors/{id}
+Delete doctor.
+
+## Appointment APIs
+
+POST /api/appointments?patientId=1&doctorId=1
+Book an appointment.
+
+GET /api/appointments
+Get all appointments.
+
+GET /api/appointments/{id}
+Get appointment by ID.
+
+DELETE /api/appointments/{id}
+Delete appointment.
+
+## HTTP status codes
+
+200 - Successful request
+201 - Resource created
+204 - Resource deleted
+400 - Invalid input
+404 - Resource not found
+500 - Internal server error
