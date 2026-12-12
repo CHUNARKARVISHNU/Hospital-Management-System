@@ -1,0 +1,51 @@
+
+# Hospital Management System Architecture
+
+## Architecture Type
+Multi-tier layered architecture.
+
+## Layers
+
+### 1. Controller Layer
+Receives HTTP requests and returns responses.
+
+### 2. Service Layer
+Contains business logic and application rules.
+
+### 3. Repository Layer
+Communicates with the database through Spring Data JPA.
+
+### 4. Entity Layer
+Defines database entities and relationships.
+
+### 5. Database Layer
+MySQL stores patient, doctor and appointment records.
+
+## Request Flow
+
+Client / Postman
+       |
+       v
+Controller
+       |
+       v
+Service
+       |
+       v
+Repository
+       |
+       v
+MySQL Database
+
+## Build Process
+1. Install Java 17 and Maven.
+2. Install and start MySQL.
+3. Create hospitaldb database.
+4. Configure application.properties.
+5. Build using Maven.
+6. Run the Spring Boot application.
+7. Test REST APIs using Postman.
+
+## Technologies
+Java, Spring Boot, REST, Hibernate,
+Spring Data JPA, MySQL, Maven and Swagger.
