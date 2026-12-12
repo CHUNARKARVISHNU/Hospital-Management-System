@@ -1,0 +1,48 @@
+
+# Hospital Management Database Design
+
+## Database Name
+hospitaldb
+
+## Tables
+
+### 1. Patients
+- id (Primary Key)
+- name
+- email (Unique)
+- phone
+
+### 2. Doctors
+- id (Primary Key)
+- name
+- specialization
+- email (Unique)
+
+### 3. Appointments
+- id (Primary Key)
+- patient_id (Foreign Key)
+- doctor_id (Foreign Key)
+- appointment_date
+- reason
+
+## Relationships
+
+1. One patient can have many appointments.
+2. One doctor can have many appointments.
+3. Each appointment belongs to one patient.
+4. Each appointment belongs to one doctor.
+
+## Entity Relationship Diagram
+
+Patient (1) -------- (Many) Appointment
+
+Doctor  (1) -------- (Many) Appointment
+
+## Primary Keys
+- patients.id
+- doctors.id
+- appointments.id
+
+## Foreign Keys
+- appointments.patient_id references patients.id
+- appointments.doctor_id references doctors.id
